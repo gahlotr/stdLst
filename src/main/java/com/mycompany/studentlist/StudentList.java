@@ -37,6 +37,8 @@ public class StudentList {
        {
           System.out.println(list[i].getName()+ " "+list[i].getSid());
        }
+
+        // This is the comment to check if pull operation works
         
     }
 }
